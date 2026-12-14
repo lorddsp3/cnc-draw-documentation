@@ -2,6 +2,8 @@
 
 ## Overview
 
+![Baisc stepper motor wiring](/images/wiring/stepper.jpg)
+
 The electronics system controls the movement of the CNC drawing machine and coordinates the operation of its stepper motors, limit switches, and pen-lift servo.
 
 The main controller is an Arduino Uno R3 fitted with a CNC Shield V4.0. The shield provides connections for the stepper motor drivers, motor power supply, and limit switches.
@@ -22,6 +24,8 @@ The system receives drawing instructions through a USB connection to a computer,
 - Connecting wires and jumper cables
 
 ## Pin Map
+
+![Complete wiring diagram](/images/wiring/complete.jpg)
 
 The Arduino communicates with the stepper drivers and other peripherals through the CNC Shield.
 

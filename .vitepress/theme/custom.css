@@ -1,32 +1,312 @@
-/* Restrained palette: ink + a single muted teal accent. */
+/* =========================================
+   CNC DRAWING MACHINE — DARK THEME
+   Pitch black + vibrant accent colors
+========================================= */
+
 :root {
-  --vp-c-brand-1: #0f766e;
-  --vp-c-brand-2: #0d9488;
-  --vp-c-brand-3: #14827a;
-  --vp-c-brand-soft: rgba(15, 118, 110, 0.12);
-  --vp-font-family-base: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --vp-home-hero-name-color: var(--vp-c-text-1);
+  /* Backgrounds */
+  --vp-c-bg: #050505;
+  --vp-c-bg-alt: #09090b;
+  --vp-c-bg-elv: #101014;
+  --vp-c-bg-soft: #0d0d12;
+
+  /* Text */
+  --vp-c-text-1: #f5f5f7;
+  --vp-c-text-2: #b4b4c0;
+  --vp-c-text-3: #777784;
+
+  /* Accent colors */
+  --vp-c-brand-1: #38bdf8;
+  --vp-c-brand-2: #818cf8;
+  --vp-c-brand-3: #6366f1;
+  --vp-c-brand-soft: rgba(56, 189, 248, 0.12);
+
+  /* Borders */
+  --vp-c-divider: #202027;
+  --vp-c-border: #252530;
+  --vp-c-gutter: #111116;
+
+  /* Typography */
+  --vp-font-family-base:
+    "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    sans-serif;
+
+  --vp-home-hero-name-color: #f5f5f7;
+  --vp-home-hero-image-background-image: radial-gradient(
+    circle,
+    rgba(56, 189, 248, 0.15),
+    transparent 70%
+  );
 }
+
 .dark {
-  --vp-c-brand-1: #2dd4bf;
-  --vp-c-brand-2: #14b8a6;
-  --vp-c-brand-3: #0d9488;
-  --vp-c-brand-soft: rgba(45, 212, 191, 0.14);
+  --vp-c-bg: #050505;
+  --vp-c-bg-alt: #09090b;
+  --vp-c-bg-elv: #101014;
+  --vp-c-bg-soft: #0d0d12;
+
+  --vp-c-brand-1: #38bdf8;
+  --vp-c-brand-2: #818cf8;
+  --vp-c-brand-3: #6366f1;
+  --vp-c-brand-soft: rgba(56, 189, 248, 0.12);
+
+  --vp-c-divider: #202027;
+  --vp-c-border: #252530;
 }
 
-.vp-doc h1 { letter-spacing: -0.02em; }
-.vp-doc h2 { letter-spacing: -0.01em; border-top: none; padding-top: 8px; }
-.vp-doc table { display: table; width: 100%; }
-.vp-doc img { border-radius: 8px; }
+/* =========================================
+   DOCUMENTATION CONTENT
+========================================= */
 
-/* Home page: plain, left-aligned, no gradient text */
-.VPHero .name, .VPHero .text { letter-spacing: -0.03em; }
-.VPFeature { border-radius: 10px; }
+.vp-doc h1 {
+  letter-spacing: -0.035em;
+  color: #ffffff;
+}
 
-/* Component thumbnails inside tables */
+.vp-doc h2 {
+  letter-spacing: -0.025em;
+  border-top: none;
+  padding-top: 18px;
+  color: #f1f5f9;
+}
+
+.vp-doc h3 {
+  color: #dbeafe;
+}
+
+.vp-doc a {
+  color: #38bdf8;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.vp-doc a:hover {
+  color: #a78bfa;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.vp-doc th {
+  background: #11111a;
+  color: #7dd3fc;
+}
+
+.vp-doc td,
+.vp-doc th {
+  border-color: #242430;
+}
+
+.vp-doc img {
+  border-radius: 10px;
+  border: 1px solid #252530;
+}
+
+/* =========================================
+   HEADER AND NAVIGATION
+========================================= */
+
+.VPNavBar {
+  background: rgba(5, 5, 5, 0.88) !important;
+  backdrop-filter: blur(18px);
+}
+
+.VPNavBar .title {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.VPNavBar .VPNavBarMenuLink:hover,
+.VPNavBar .VPNavBarMenuLink.active {
+  color: #38bdf8;
+}
+
+/* Sidebar */
+.VPSidebar {
+  background: #070709 !important;
+}
+
+.VPSidebarItem .text {
+  transition: color 0.2s ease;
+}
+
+.VPSidebarItem.is-active > .item > .link > .text {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+/* =========================================
+   HOME PAGE
+========================================= */
+
+.VPHero .name,
+.VPHero .text {
+  letter-spacing: -0.045em;
+}
+
+.VPHero .name {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.VPHero .text {
+  color: #a5b4fc;
+}
+
+.VPHero .tagline {
+  color: #a1a1aa;
+}
+
+/* Feature cards */
+.VPFeature {
+  background: linear-gradient(145deg, #111118, #09090d) !important;
+
+  border: 1px solid #252535;
+  border-radius: 14px;
+  transition: all 0.25s ease;
+}
+
+.VPFeature:hover {
+  border-color: rgba(56, 189, 248, 0.55);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(56, 189, 248, 0.07);
+}
+
+.VPFeature .title {
+  color: #f1f5f9;
+}
+
+.VPFeature .details {
+  color: #a1a1aa;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.VPButton.brand {
+  background: linear-gradient(110deg, #0284c7, #4f46e5);
+  border: none;
+  color: #ffffff;
+  transition: all 0.25s ease;
+}
+
+.VPButton.brand:hover {
+  background: linear-gradient(110deg, #0ea5e9, #6366f1);
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.22);
+}
+
+.VPButton.alt {
+  background: #15151c;
+  border: 1px solid #30303d;
+  color: #e4e4e7;
+}
+
+.VPButton.alt:hover {
+  border-color: #38bdf8;
+}
+
+/* =========================================
+   CODE BLOCKS
+========================================= */
+
+.vp-doc div[class*="language-"] {
+  background: #0b0b10;
+  border: 1px solid #242430;
+  border-radius: 12px;
+}
+
+.vp-doc div[class*="language-"] code {
+  color: #d4d4e0;
+}
+
+.vp-doc div[class*="language-"] .highlighted {
+  background: rgba(56, 189, 248, 0.1);
+}
+
+/* =========================================
+   CUSTOM CONTAINERS
+========================================= */
+
+.vp-doc .custom-block {
+  border-radius: 12px;
+  border: 1px solid #282838;
+  background: #0c0c12;
+}
+
+.vp-doc .custom-block.tip {
+  border-color: rgba(56, 189, 248, 0.35);
+  background: rgba(14, 165, 233, 0.07);
+}
+
+.vp-doc .custom-block.warning {
+  border-color: rgba(245, 158, 11, 0.35);
+  background: rgba(245, 158, 11, 0.06);
+}
+
+.vp-doc .custom-block.danger {
+  border-color: rgba(244, 63, 94, 0.35);
+  background: rgba(244, 63, 94, 0.06);
+}
+
+/* =========================================
+   COMPONENT THUMBNAILS
+========================================= */
+
 .vp-doc td img {
   width: 72px;
   height: 72px;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
+  background: #111116;
+  padding: 4px;
+}
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.VPLocalSearchBox .shell {
+  background: #101016;
+  border: 1px solid #30303d;
+  border-radius: 14px;
+}
+
+.VPLocalSearchBox .search-input {
+  background: #09090d;
+  color: #ffffff;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #30303d;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}
+
+/* =========================================
+   SELECTION
+========================================= */
+
+::selection {
+  background: rgba(56, 189, 248, 0.3);
+  color: #ffffff;
 }
