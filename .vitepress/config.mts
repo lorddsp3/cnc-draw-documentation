@@ -19,7 +19,7 @@ export default defineConfig({
 
   themeConfig: {
     logo: {
-      src: `${base}/favicon.svg`,
+      src: `${base}favicon.svg`,
       width: 22,
       height: 22,
     },
