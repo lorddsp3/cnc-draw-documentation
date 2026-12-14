@@ -19,7 +19,7 @@ export default defineConfig({
 
   themeConfig: {
     logo: {
-      src: `${base}favicon.svg`,
+      src: "https://lorddsp3.github.io/cnc-draw-documentation/favicon.svg",
       width: 22,
       height: 22,
     },
