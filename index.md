@@ -6,7 +6,7 @@ hero:
   text: Build guide and documentation
   tagline: Everything needed to build, wire, configure and run a two-axis pen plotter, from the parts list to your first drawing.
   image:
-    src: /public/images/home.png
+    src: home.png
     alt: CNC Drawing Machine
   actions:
     - theme: brand
