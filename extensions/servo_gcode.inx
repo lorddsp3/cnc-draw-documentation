@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+    <name>V1 Servo Gcode</name>
+    <id>org.mi.grbl.servo_gcode</id>
+
+    <param name="tab" type="notebook">
+        <page name="splash" _gui-text="Servo V1">
+            <param name="pen_down_cmd" type="string" gui-text="Command before each path (M3 = servo S# angle):">M3</param>
+            <param name="pen_up_cmd" type="string" gui-text="Command after each path:">M5</param>
+            <param name="angle" type="int" min="0" max="10000" gui-text="Angle for servo S# (0-180):">90</param>
+            <param name="delay" type="float" min="0" max="10" precision="2" gui-text="Delay after each servo move (s):">1.0</param>
+            <param name="travel_speed" type="int" min="1" max="12000" gui-text="Travel speed (mm/min):">10000</param>
+            <param name="draw_speed" type="int" min="1" max="12000" gui-text="Drawing speed (mm/min):">2500</param>
+            <param name="smoothness" type="float" min="0.001" max="5" precision="3" gui-text="Curve accuracy (mm, smaller = smoother):">0.05</param>
+            <param name="flip_y" type="bool" gui-text="Flip Y axis (page bottom-left = 0,0)">true</param>
+            <param name="directory" type="string" gui-text="Save to folder (empty = home folder):">/home/lorddsp3/Projects/Gcodes</param>
+            <param name="filename" type="string" gui-text="File name:">Draw.gcode</param>
+            <param name="add_suffix" type="bool" gui-text="Add numeric suffix (servo_0001.gcode ...)">true</param>
+        </page>
+    </param> 
+    <param name="footer" type="description" xml:space="preserve">
+DSP Gcode Tools | V3 | November 29, 2026</param>
+
+    <effect needs-live-preview="false">
+        <object-type>all</object-type>
+        <effects-menu>
+            <submenu name="0DSP Gcode Tools"/>
+        </effects-menu>
+    </effect>
+
+    <script>
+        <command location="inx" interpreter="python">servo_gcode.py</command>
+    </script>
+</inkscape-extension>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>IMG &gt; Line Shading</name>
+  <id>org.ekips.filter.line_shading</id>
+  <param name="active-tab" type="notebook">
+    <page name="Options" gui-text="Options">
+      <param name="waveform" type="optiongroup" gui-text="Waveform">
+        <option value="sin">Sinusoidal</option>
+        <option value="sin_b">Sinusoidal (brute force)</option>
+        <option value="saw">Triangle wave</option>
+        <option value="square">Square wave</option>
+      </param>
+      <param name="num_lines" type="int" 
+          min="1" max="1000000000" gui-text="Number of lines:">20</param>
+      <param name="min_period" type="float" 
+          min="0.05" max="1000000000" 
+          precision="2" gui-text="Min period:">0.1
+      </param>
+      <param name="max_period" type="float" 
+          min="0.05" max="1000000000" 
+          precision="2" gui-text="Max period:">2.0
+      </param>
+      <param name="min_amplitude" type="float" 
+          min="0.0" max="1000000000" 
+          precision="2" gui-text="Min amplitude:">0.0
+      </param>
+      <param name="max_amplitude" type="float" 
+          min="0.0" max="1000000000" 
+          precision="2" gui-text="Max amplitude:">1.0
+      </param>
+      <param name="gamma" type="float" 
+          min="0.1" max="10.0" 
+          precision="2" gui-text="Gamma:">2.2
+      </param>
+      <param name="line_width" type="float" min="0.01" max="1000" precision="2" gui-text="Line width:">0.25</param>
+      <param name="units" type="optiongroup" gui-text="Units:" appearance="minimal">
+        <option value="mm">mm</option>
+        <option value="px">px</option>
+        <option value="pt">pt</option>
+        <option value="pc">pc</option>
+        <option value="in">in</option>
+      </param>
+      <param name="remove" type="bool" gui-text="Remove image">false</param>
+    </page>
+
+    <page name="Help" gui-text="Help">
+      <param name="help_intro" type="description" xml:space="preserve">This extension turns the selected image into wavy lines, like a drawing made with one continuous pen stroke per row.
+      </param>
+      <param name="help_lines" type="description" xml:space="preserve">Number of lines: How many rows the image is split into. More lines = more detail+time.
+      </param>
+      <param name="help_period" type="description" xml:space="preserve">Period : How long one wave is, measured in line spacings. The minimum is used for black areas and the maximum for white areas.
+          Short period = tight waves (darker).
+          Long period = stretched waves (lighter).
+      </param>
+      <param name="help_amp" type="description" xml:space="preserve">Amplitude : How tall each wave is, measured in line spacings. The minimum is used for white areas and the maximum for black areas. A value of 1.0 makes a wave reach the neighbouring line, so larger values will make lines overlap.
+      </param>
+      <param name="help_gamma" type="description" xml:space="preserve">Gamma : Adjusts the mid-tones of the image. 
+          Higher = darker mid-tones.
+          Lower = lighter mid-tones.
+      </param>
+    </page>
+  </param>
+  <param name="footer" type="description" xml:space="preserve">
+DSP Gcode Tools | V3 | November 29, 2026 </param>
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="0DSP Gcode Tools"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">line_shading.py</command>
+  </script>
+</inkscape-extension>

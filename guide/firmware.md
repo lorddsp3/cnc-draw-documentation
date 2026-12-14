@@ -6,14 +6,15 @@ The CNC drawing machine uses custom servo-enabled, GRBL-compatible motion-contro
 
 The firmware interprets G-code commands received from a computer and converts them into step and direction signals for controlling the X-axis and Y-axis stepper motors. It also supports homing operations through limit switches and servo-based pen lifting.
 
-**Reasons for selecting this firmware:**
+::: tip Firmware Source Code
 
-- Supports two-axis stepper motor control.
-- Accepts standard G-code commands.
-- Provides configurable movement speed and acceleration.
-- Supports limit switches and axis homing.
-- Allows servo-controlled pen-up and pen-down operations.
-- Works with Universal G-code Sender (UGS) for machine control.
+The complete Arduino firmware used in this CNC drawing machine is available below.
+
+**[Download CNC Firmware](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/firmware)**
+
+You can open the file using the Arduino IDE, review the source code, or upload it to a compatible Arduino board.
+
+:::
 
 ## Flashing
 
@@ -45,6 +46,18 @@ Once uploaded, the Arduino stores the firmware and can execute incoming G-code c
 After flashing, the firmware parameters are configured to match the mechanical dimensions, motor characteristics, and movement requirements of the CNC plotter.
 
 The configuration is accessed through a serial connection using Universal G-code Sender (UGS).
+
+::: warning Firmware Configuration
+
+The recommended machine configuration settings are provided in the file below.
+
+**[Download GRBL Configuration File](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/firmware/GRBL-Config.txt)**
+
+Open the Arduino IDE and connect your Arduino board. Open the **Serial Monitor**, set the baud rate to **115200**, and enter the configuration commands from the downloaded file one at a time.
+
+Restart the controller after applying the settings.
+
+:::
 
 **Important configuration parameters:**
 

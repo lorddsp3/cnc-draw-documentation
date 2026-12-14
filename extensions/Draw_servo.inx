@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <_name>V2 Servo Gcode</_name>
+  <id>bluecomtech.com4xiDraw_servo</id>
+  <dependency type="executable" location="extensions">Draw_servo.py</dependency>
+  <!-- <dependency type="executable" location="extensions">inkex.py</dependency> -->
+
+  <param name="tab" type="notebook">
+      <page name="splash" _gui-text="Servo V2">
+          <param name="servo-up-command" type="string" _gui-text="   Pen (Servo) Up Command:">M3</param>
+          <param name="servo-down-command" type="string" _gui-text="   Pen (Servo) Down Command:">M5</param>
+          <param name="travel-speed" type="int" min="0" max="15000" _gui-text="   Travel Speed (mm/min or in/min):">10000</param>
+          <param name="drawing-speed" type="int" min="0" max="15000" _gui-text="   Drawing Speed (mm/min or in/min):">2500</param>
+          <param name="servo-up" type="int" min="0" max="255" _gui-text="   Servo Up Angle S# (0-255):">90</param>
+          <param name="servo-down" type="int" min="0" max="255" _gui-text="   Servo Down Angle S# (0-255):">90</param>
+          <param name="delay" type="float" min="0" max="1000" _gui-text="   Delay (ms or s):">0.2</param>	
+          <param name="passes" type="int" min="1" max="100" _gui-text="   Passes:">1</param>
+          <param name="pass-depth" type="float" min="0" max="10" _gui-text="   Pass Depth (mm or in):">1</param>
+          <param name="directory" type="string" _gui-text="   Directory:">/home/lorddsp3/Projects/Gcodes</param>
+          <param name="filename" type="string" _gui-text="   Filename:">Draw.gcode</param>
+          <param name="add-numeric-suffix-to-filename" type="boolean" _gui-text="   Add numeric suffix to filename">true</param>
+
+          <param name="unit" type="enum" _gui-text="   All Units (mm or in):">
+            <item value="G21 (All units in mm)">mm</item>
+            <item value="G20 (All units in inches)">in</item>
+          </param>
+      </page>
+  </param> 
+  <param name="footer" type="description" xml:space="preserve">
+DSP Gcode Tools | V3 | November 29, 2026</param>
+
+  <effect>
+    <effects-menu>
+      <submenu _name="0DSP Gcode Tools"/>
+    </effects-menu>
+    <object-type>path</object-type>
+  </effect>
+
+  <script>
+    <command reldir="extensions" interpreter="python">Draw_servo.py</command>
+  </script>
+
+</inkscape-extension>

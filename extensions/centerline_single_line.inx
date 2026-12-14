@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>DSP_Centerline</name>
+  <id>user.centerline.singleline</id>
+  <param name="tab" type="notebook">
+    <page name="main" gui-text="Settings">
+      <param name="resolution" type="int" min="200" max="6000" gui-text="Raster resolution (pixels along longest side):" gui-description="Higher = more accurate but slower. 1200-2000 is a good start.">1500</param>
+      <param name="simplify" type="float" precision="2" min="0.0" max="10.0" gui-text="Simplify tolerance (pixels):" gui-description="Higher = fewer points and smoother lines.">1.0</param>
+      <param name="min_spur" type="int" min="0" max="200" gui-text="Remove short spurs/specks shorter than (pixels):" gui-description="Cleans little whiskers left by thinning. 0 = keep everything.">10</param>
+      <param name="stroke_width" type="float" precision="2" min="0.01" max="20" gui-text="Output stroke width:">0.5</param>
+      <param name="delete_original" type="bool" gui-text="Delete original shapes">false</param>
+      <param name="hide_original" type="bool" gui-text="Hide original shapes (if not deleted)">true</param>
+    </page>
+    <page name="help" gui-text="Help">
+      <param name="header" type="description" xml:space="preserve">Raster resolution: 1500 is the default. Raise it for fine detail, lower it if it's slow.
+      </param>
+      <param name="header" type="description" xml:space="preserve">Simplify tolerance: higher gives fewer points and smoother lines, which means fewer tiny G-code moves.
+      </param>
+      <param name="header" type="description" xml:space="preserve">Remove spurs: this deletes the small whiskers that thinning leaves at corners.
+      </param>
+      <param name="header" type="description" xml:space="preserve">Stroke width: this is only the display width and doesn't affect G-code.
+      </param>
+    </page>
+  </param>
+  <param name="footer" type="description" xml:space="preserve">
+DSP Gcode Tools | V3 | November 29, 2026</param>
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="0DSP Gcode Tools"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">centerline_single_line.py</command>
+  </script>
+</inkscape-extension>

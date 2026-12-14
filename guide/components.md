@@ -60,16 +60,18 @@ The list includes both A4988 and TMC2208 drivers. Use one type for both axes: th
 
 Eight parts are printed in total. Download the STL files and print them before starting assembly.
 
-| Image                                                                 | Part              | File                                            |
-| --------------------------------------------------------------------- | ----------------- | ----------------------------------------------- |
-| ![Raft mount](/images/components/raftmount_preview.webp)              | Raft mount        | [RaftMount.stl](/stl/RaftMount.stl)             |
-| ![Y servo housing](/images/components/y-servo-housing_preview.webp)   | Y servo housing   | [Y-Servo-Housing.stl](/stl/Y-Servo-Housing.stl) |
-| ![Finger dial](/images/components/fingerdial_preview.webp)            | Finger dial (x2)  | [FingerDial.stl](/stl/FingerDial.stl)           |
-| ![Base end, idle](/images/components/baseend-idle_preview.webp)       | Base end, idle    | [BaseEnd-Idle.stl](/stl/BaseEnd-Idle.stl)       |
-| ![Base end, powered](/images/components/baseend-powered_preview.webp) | Base end, powered | [BaseEnd-Powered.stl](/stl/BaseEnd-Powered.stl) |
-| ![Servo arm](/images/components/servoarm_preview.webp)                | Servo arm         | [ServoArm.stl](/stl/ServoArm.stl)               |
-| ![Y pen end](/images/components/y-pen-end_preview.webp)               | Y pen end         | [Y-Pen-End.stl](/stl/Y-Pen-End.stl)             |
-| ![Pen slider](/images/components/penslider_preview.webp)              | Pen slider        | [PenSlider.stl](/stl/PenSlider.stl)             |
+| Image                                                                 | Part              | File                                                                                                               |
+| --------------------------------------------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------ |
+| ![Raft mount](/images/components/raftmount_preview.webp)              | Raft mount        | [RaftMount.stl](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/public/stl/RaftMount.stl)             |
+| ![Y servo housing](/images/components/y-servo-housing_preview.webp)   | Y servo housing   | [Y-Servo-Housing.stl](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/public/stl/Y-Servo-Housing.stl) |
+| ![Finger dial](/images/components/fingerdial_preview.webp)            | Finger dial (x2)  | [FingerDial.stl](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/public/stl/FingerDial.stl)           |
+| ![Base end, idle](/images/components/baseend-idle_preview.webp)       | Base end, idle    | [BaseEnd-Idle.stl](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/public/stl/BaseEnd-Idle.stl)       |
+| ![Base end, powered](/images/components/baseend-powered_preview.webp) | Base end, powered | [BaseEnd-Powered.stl](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/public/stl/BaseEnd-Powered.stl) |
+| ![Servo arm](/images/components/servoarm_preview.webp)                | Servo arm         | [ServoArm.stl](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/public/stl/ServoArm.stl)               |
+| ![Y pen end](/images/components/y-pen-end_preview.webp)               | Y pen end         | [Y-Pen-End.stl](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/public/stl/Y-Pen-End.stl)             |
+| ![Pen slider](/images/components/penslider_preview.webp)              | Pen slider        | [PenSlider.stl](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/public/stl/PenSlider.stl)             |
+
+[Folder](https://github.com/lorddsp3/cnc-draw-documentation/tree/main/public/stl)
 
 ## Tools and consumables
 
