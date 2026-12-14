@@ -18,7 +18,11 @@ export default defineConfig({
   head: [["link", { rel: "icon", href: `${base}favicon.svg` }]],
 
   themeConfig: {
-    logo: { src: `/public/favicon.svg`, width: 22, height: 22 },
+    logo: {
+      src: `${base}favicon.svg`,
+      width: 22,
+      height: 22,
+    },
     siteTitle: "CNC Drawing Machine",
 
     nav: [

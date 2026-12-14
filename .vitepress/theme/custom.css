@@ -310,3 +310,23 @@
   background: rgba(56, 189, 248, 0.3);
   color: #ffffff;
 }
+
+.VPHero .image-container {
+  max-width: 600px !important;
+  width: 100%;
+  transform: translateX(40px);
+}
+
+.VPHero .image-container img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 16px;
+  filter: drop-shadow(0 0 30px rgba(255, 183, 213, 0.18));
+}
+
+/* Keep image centered on smaller screens */
+@media (max-width: 768px) {
+  .VPHero .image-container {
+    transform: none;
+  }
+}
