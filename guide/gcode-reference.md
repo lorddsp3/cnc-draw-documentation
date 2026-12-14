@@ -32,7 +32,7 @@ These commands are interpreted by the servo-enabled firmware to control the pen-
 
 The following example demonstrates a simple square drawing using absolute positioning.
 
-```gcode
+```text
 G21
 G90
 
